@@ -33,5 +33,5 @@ We will have six different interacting Docker containers to implement the system
 
 ## Microservice architecture
 Utilizing [API Maps](https://hackernoon.com/visualising-complex-apis-using-api-map-f09f617acb32)
-
+![A diagram showing the REST APIs defined by the project](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/Microservice%20architecture.png)
 * Discussion
