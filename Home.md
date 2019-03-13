@@ -29,5 +29,3 @@ The tutorial is based around a highly simplified view of the order processing fl
 ## Container inventory
 ![A diagram showing all the Docker containers that comprise the tutorial](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/Container%20inventory.png)
 We will have six different interacting Docker containers to implement the system. Two of these will be images straight out of Docker Hub (mysqldb and mongodb). The other four are images that we maintain and build ourselves.
-; mysqlsb -- 
-: Def
