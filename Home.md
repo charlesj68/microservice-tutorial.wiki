@@ -17,15 +17,21 @@ The tutorial is based around a highly simplified view of the order processing fl
 
 ## Order Lifecycle
 ![State diagram showing the life cycle of an order as implemented within the tutorial](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/Order%20Lifecycle.png)
-* An order will go through a series of stages on its way to fulfillment. First, it gets created and entered into the system.
+An order will go through a series of stages on its way to fulfillment:
+* First, it gets created and entered into the system.
 * Then it goes through preparation by the staff and is eventually served to the customer.
-* After serving the order remains open until the customers pay and checkout.
-* Upon chackout, the order is closed.
-
-## Microservice architecture
-* Diagram
-* Discussion
+* After serving the order remains open until the customer pays and checks out.
+* Upon checkout, the order is closed.
 
 ## Container inventory
 ![A diagram showing all the Docker containers that comprise the tutorial](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/Container%20inventory.png)
 We will have six different interacting Docker containers to implement the system. Two of these will be images straight out of Docker Hub (mysqldb and mongodb). The other four are images that we maintain and build ourselves.
+* We use a MySQL container image from Docker Hub to hold menu data and provide a service interface to it through a flask-based API in the corp container
+* We use a MongoDB container image from Docker Hub to hold the order data, and provide a service interface to that also through a flask-based API in the locations container.
+* The simulation is driven by a multi-threaded python app in the simulator container.
+* Finally, we provide a way to check what is happening through a bit of front-end code in the viewer container.
+
+## Microservice architecture
+Utilizing [API Maps](https://hackernoon.com/visualising-complex-apis-using-api-map-f09f617acb32)
+
+* Discussion
