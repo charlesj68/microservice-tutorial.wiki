@@ -19,5 +19,5 @@ The tutorial is based around a highly simplified view of a coffee shop order pro
 * Discussion
 
 ## Container inventory
-* Diagram
+![A diagram showing all the Docker containers that comprise the tutorial](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/Container%20inventory.png)
 * Discussion
