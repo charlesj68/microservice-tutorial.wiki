@@ -5,6 +5,19 @@ This tutorial is currently under development
 # Overview
 The tutorial is based around a highly simplified view of a coffee shop order processing flow. Our little shop is part of a corporate chain. Menus are determined and controlled by headquarters, but the responsibility of tracking the individual orders is up to the store.
 # Design Details
-* [Order Lifecycle](https://github.com/charlesj68/microservice-tutorial/wiki/Order-lifecycle)
-* Microservice architecture
-* Container inventory
+
+## System
+![Diagram showing system components and data flows](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/System%20Design.png)
+* Discussion
+
+## Order Lifecycle
+![State diagram showing the life cycle of an order as implemented within the tutorial](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/Order%20Lifecycle.png)
+* Discussion
+
+## Microservice architecture
+* Diagram
+* Discussion
+
+## Container inventory
+* Diagram
+* Discussion
