@@ -1,11 +1,13 @@
 # Purpose
-This microservice tutorial in intended to provide a toy project that implements a couple simple microservices within Docker containers, all orchestrated by Ansible. The idea is to provide a simple framework to understand building systems using a microservice approach, accompanied by videos that offer a deeper walk through the various parts of the code.
+This microservice tutorial is intended to provide a toy project that implements a couple simple microservices within Docker containers, all orchestrated by Ansible. The purpose is to provide a simple framework within which one can play with building systems using a microservice approach. There will be accompanying videos that offer code walkthroughs.
 
 # Status
-This tutorial is currently under development
+* The code is fully functional
+* The tutorial wiki is under development
+* The walkthrough videos are planned
 
 # Overview
-The tutorial is based around a highly simplified view of the order processing flow at a coffee shop. Our little shop is part of a corporate chain. Menus are determined and controlled by headquarters, but the responsibility of tracking the individual orders is up to the store.
+The tutorial is based around a highly simplified view of the order processing flow at a coffee shop. Our little shop is part of a corporate chain. Menus are determined and controlled by headquarters, but the responsibility of tracking the individual orders is up to the store. Orders pass through a defined lifecycle or creation, preparation, serving, and closing.
 
 # Design Details
 
@@ -40,3 +42,26 @@ Utilizing [API Maps](https://hackernoon.com/visualising-complex-apis-using-api-m
     * The locations service is only slightly more complex because it has to support two use cases:
         * The creation, advancement, and resolution of orders; and
         * A set of queries that will enable the viewer application
+
+## File structure
+* ![folder icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/folder-icon.png) corp
+    * Contains source code and a Dockerfile for the microservice interface into the Corporate menu database
+* ![folder icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/folder-icon.png) docs
+    * Contains resources used by our wiki documentation
+* ![folder icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/folder-icon.png) locations
+    * Contains source code and a Dockerfile for the microservice interface into the individual shop. This primarily
+     supports the order lifecycle.
+* ![folder icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/folder-icon.png) simulator
+    * Contains the source code and Dockerfile for a container that will drive the simulation. It will utilize
+    the Corporate and Location microservices to create orders and move them through the stages of their lifecycle.
+* ![folder icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/folder-icon.png) viewer
+    * Contains source code and a Dockerfile for a container that will provide a view into the contents of the Locations
+    microservice.
+* ![file icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/text-icon.png) .gitignore
+* ![file icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/unknown-icon.png) hosts
+    * The Ansible hosts file enumerates the inventory of machines that will participate in actions defined by playbooks. 
+    In our case this contains only localhost, since we are running our various services in Docker containers instead of 
+    orchestrating across different hosts.
+* ![file icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/yaml-icon.png) playbook.yaml
+    * The Ansible playbook that starts everything
+* ![file icon](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/md-icon.png) README.md
