@@ -34,4 +34,9 @@ We will have six different interacting Docker containers to implement the system
 ## Microservice architecture
 Utilizing [API Maps](https://hackernoon.com/visualising-complex-apis-using-api-map-f09f617acb32)
 ![A diagram showing the REST APIs defined by the project](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/Microservice%20architecture.png)
-* Discussion
+* Corp service
+    * The corp service only has to provide the menus that the shop may offer. As such, there is only a single endpoint in our API.
+* Locations service
+    * The locations service is only slightly more complex because it has to support two use cases:
+        * The creation, advancement, and resolution of orders; and
+        * A set of queries that will enable the viewer application
