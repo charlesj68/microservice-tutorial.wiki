@@ -13,6 +13,7 @@ The tutorial is based around a highly simplified view of the order processing fl
 
 ## Whole System
 ![Diagram showing system components and data flows](https://github.com/charlesj68/microservice-tutorial/blob/master/docs/static/System%20Design.png)
+
 In the world of this little shop, the menu is determined and controlled by a central source, corporate headquarters. Thus we need some service to provide us with the list of available menu items.
 
 The lifecycle of an order is controlled by the shop. That lifecycle needs to be wrapped in its own service.
