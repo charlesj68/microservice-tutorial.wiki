@@ -9,6 +9,9 @@ This microservice tutorial is intended to provide a toy project that implements 
 # Overview
 The tutorial is based around a highly simplified view of the order processing flow at a coffee shop. Our little shop is part of a corporate chain. Menus are determined and controlled by headquarters, but the responsibility of tracking the individual orders is up to the store. Orders pass through a defined lifecycle of creation, preparation, serving, and closing.
 
+# Video Walkthoughs
+
+
 # Design Details
 
 ## Whole System
